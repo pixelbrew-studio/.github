@@ -12,16 +12,16 @@ Pixelbrew is a studio, not an agency or consultancy. It is a public workbench fo
 
 ## Public Repos
 
-- [pb-suite](https://pixelbrew.studio/work/pb-suite) ([GitHub](https://github.com/pixelbrew-studio/pb-suite)) — local command suite for reviews, QA, copy checks, security passes, and release discipline.
-- [og-route-kit](https://pixelbrew.studio/work/og-route-kit) ([GitHub](https://github.com/pixelbrew-studio/og-route-kit)) — code-rendered Open Graph image routes for Next.js: typed `next/og` endpoints from TSX card components.
-- [quote-locator](https://pixelbrew.studio/work/quote-locator) ([GitHub](https://github.com/pixelbrew-studio/quote-locator)) — TypeScript utility for locating claimed quotes inside source text.
-- [eval-metrics-ts](https://pixelbrew.studio/work/eval-metrics-ts) ([GitHub](https://github.com/pixelbrew-studio/eval-metrics-ts)) — dependency-light metrics for classification and ranking evaluations.
+- [og-route-kit](https://github.com/pixelbrew-studio/og-route-kit) — Open Graph image routes for Next.js from typed `next/og` endpoints, plus an `audit` command that checks the cards a live site already serves. `npm i og-route-kit`
+- [quote-locator](https://github.com/pixelbrew-studio/quote-locator) — finds a claimed quote inside its source text and returns the span, so a citation can be checked instead of trusted. `npm i quote-locator`
+- [eval-metrics-ts](https://github.com/pixelbrew-studio/eval-metrics-ts) — dependency-light metrics for classification and ranking evaluations.
+- [pb-suite](https://github.com/pixelbrew-studio/pb-suite) — local command suite for reviews, QA, copy checks, security passes, and release discipline.
 
-## Flagship
+Each repo's README has the install line and the first command to run. Work notes for each one live at [pixelbrew.studio/work](https://pixelbrew.studio/work).
 
-[Evalgist](https://evalgist.ai) is the current flagship: evidence-grounded AI evaluation software for privacy-sensitive document workflows. The founder and company context is anchored on the [Evalgist About page](https://evalgist.ai/about).
+## Evalgist
 
-Evalgist product code is company-owned and private. Pixelbrew publishes clean-room tools and patterns around building careful AI-native software without publishing Evalgist implementation details, prompts, fixtures, screenshots, audits, or internal findings.
+[Evalgist](https://evalgist.ai) is where most of these patterns come from: evidence-grounded AI evaluation for privacy-sensitive document workflows. Its product code is company-owned and private. Pixelbrew publishes clean-room tools and patterns around building careful AI-native software without publishing Evalgist implementation details, prompts, fixtures, screenshots, audits, or internal findings.
 
 ## Links
 
