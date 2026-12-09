@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://pixelbrew.studio">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/pixelbrew-lockup-dark.svg">
-      <img src="assets/pixelbrew-lockup-light.svg" alt="Pixelbrew Studio" width="430" height="120">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/pixelbrew-mark-dark.svg">
+      <img src="assets/pixelbrew-mark-light.svg" alt="Pixelbrew Studio" width="160" height="160">
     </picture>
   </a>
 </p>
