@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://pixelbrew.studio">
-    <img src="assets/pixelbrew-mark.svg" alt="Pixelbrew Studio" width="88" height="88">
+    <img src="assets/pixelbrew-wordmark.svg" alt="Pixelbrew Studio" width="228" height="80">
   </a>
 </p>
 
@@ -14,7 +14,7 @@ Pixelbrew is a studio, not an agency or consultancy. It is a public workbench fo
 - [quote-locator](https://github.com/pixelbrew-studio/quote-locator): finds a claimed quote inside its source text and returns the span, so a citation can be checked instead of trusted. `npm i quote-locator`
 - [eval-metrics-ts](https://github.com/pixelbrew-studio/eval-metrics-ts): dependency-light metrics for classification and ranking evaluations.
 
-Small TypeScript packages for evidence, evaluation, and product engineering. Local command-line tools that make AI-assisted development more disciplined. Clean-room experiments that can be reused as code, patterns, or references. Work notes for each repo live at [pixelbrew.studio/work](https://pixelbrew.studio/work).
+Beyond the packages: local command-line tools that make AI-assisted development more disciplined, and clean-room experiments that can be reused as code, patterns, or references. Work notes for each repo live at [pixelbrew.studio/work](https://pixelbrew.studio/work).
 
 ## Evalgist
 
