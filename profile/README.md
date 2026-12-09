@@ -15,7 +15,6 @@ Pixelbrew is a studio, not an agency or consultancy. It is a public workbench fo
 - [og-route-kit](https://github.com/pixelbrew-studio/og-route-kit) — Open Graph image routes for Next.js from typed `next/og` endpoints, plus an `audit` command that checks the cards a live site already serves. `npm i og-route-kit`
 - [quote-locator](https://github.com/pixelbrew-studio/quote-locator) — finds a claimed quote inside its source text and returns the span, so a citation can be checked instead of trusted. `npm i quote-locator`
 - [eval-metrics-ts](https://github.com/pixelbrew-studio/eval-metrics-ts) — dependency-light metrics for classification and ranking evaluations.
-- [pb-suite](https://github.com/pixelbrew-studio/pb-suite) — local command suite for reviews, QA, copy checks, security passes, and release discipline.
 
 Each repo's README has the install line and the first command to run. Work notes for each one live at [pixelbrew.studio/work](https://pixelbrew.studio/work).
 
